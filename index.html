@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mands Market - Toshkent bo'yicha eng arzon narxni toping</title>
+  <meta name="description" content="Toshkentda mahsulotlar uchun eng arzon narxlarni toping. Korzinka Go, Yandex Lavka, Havas va Makro bo'yicha fiyatlarni solishtiring.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="home">
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo">
+        <span>Mands Market</span>
+        <div class="logo-tagline">Eng arzon narxni toping</div>
+      </a>
+      
+      <div class="header-center">
+        <div class="district-selector">📍 Yunusobod</div>
+      </div>
+
+      <div class="header-right">
+        <div class="auth-links">
+          <a href="login.html">Kirish</a>
+          <a href="register.html">Ro'yxatdan o'tish</a>
+        </div>
+        <button class="menu-toggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-container">
+      <!-- Left Side -->
+      <div class="hero-content">
+        <div class="hero-eyebrow">Toshkent bo'yicha narx solishtirish</div>
+        <h1 class="hero-title">Toshkentda mahsulotni qayerda arzonroq topish mumkinligini bir zumda biling</h1>
+        <p class="hero-description">Mands Market bir nechta do'konlar bo'yicha mahsulot narxlarini solishtiradi va sizga eng arzon variantni topib beradi.</p>
+        
+        <div class="search-bar">
+          <input type="text" class="search-input" placeholder="Masalan: mol go'shti, cola, lavash, tuxum...">
+          <select class="district-select">
+            <option value="Yunusobod">Yunusobod</option>
+            <option value="Chilonzor">Chilonzor</option>
+            <option value="Mirobod">Mirobod</option>
+            <option value="Mirzo-Ulug'bek">Mirzo-Ulug'bek</option>
+            <option value="Yakkasaroy">Yakkasaroy</option>
+            <option value="Sergeli">Sergeli</option>
+            <option value="Olmazor">Olmazor</option>
+            <option value="Shayxontohur">Shayxontohur</option>
+            <option value="Uchtepa">Uchtepa</option>
+            <option value="Yashnobod">Yashnobod</option>
+          </select>
+          <button class="search-button">Narxlarni solishtirish</button>
+        </div>
+
+        <div class="search-bar-secondary">
+          Korzinka Go, Yandex Lavka, Havas va Makro bo'yicha qidiruv
+        </div>
+
+        <div class="trending-keywords">
+          <span class="keyword-pill">mol go'shti</span>
+          <span class="keyword-pill">tuxum</span>
+          <span class="keyword-pill">cola</span>
+          <span class="keyword-pill">lavash</span>
+          <span class="keyword-pill">sut</span>
+        </div>
+      </div>
+
+      <!-- Right Side -->
+      <div class="hero-visual">
+        <div class="comparison-frame">
+          <div class="frame-header">
+            <div class="frame-title">Mol go'shti 1 kg solishtirish</div>
+            <div class="district-badge">Yunusobod</div>
+          </div>
+          <div class="price-cards">
+            <div class="price-card cheapest">
+              <div class="card-store">Havas</div>
+              <div class="card-price">
+                <span class="card-price-main">82 000</span>
+                <span style="color: var(--text-muted); font-size: 0.875rem;">so'm</span>
+              </div>
+              <div class="cheapest-badge">Eng arzon</div>
+            </div>
+            <div class="price-card">
+              <div class="card-store">Korzinka Go</div>
+              <div class="card-price">
+                <span class="card-price-main">85 000</span>
+                <span style="color: var(--text-muted); font-size: 0.875rem;">so'm</span>
+              </div>
+            </div>
+            <div class="price-card">
+              <div class="card-store">Makro</div>
+              <div class="card-price">
+                <span class="card-price-main">87 000</span>
+                <span style="color: var(--text-muted); font-size: 0.875rem;">so'm</span>
+              </div>
+            </div>
+            <div class="price-card">
+              <div class="card-store">Yandex Lavka</div>
+              <div class="card-price">
+                <span class="card-price-main">88 000</span>
+                <span style="color: var(--text-muted); font-size: 0.875rem;">so'm</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popular Categories -->
+  <section style="background-color: white;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Mashhurandagi kategoriyalar</h2>
+        <p>O'z mahsulotingizni topish uchun kategoriyani tanlang</p>
+      </div>
+      <div class="categories-grid">
+        <a href="results.html?category=Go'sht" class="category-card" data-category="Go'sht">
+          <div class="category-icon">🥩</div>
+          <div class="category-name">Go'sht</div>
+        </a>
+        <a href="results.html?category=Ichimliklar" class="category-card" data-category="Ichimliklar">
+          <div class="category-icon">🥤</div>
+          <div class="category-name">Ichimliklar</div>
+        </a>
+        <a href="results.html?category=Sut mahsulotlari" class="category-card" data-category="Sut mahsulotlari">
+          <div class="category-icon">🥛</div>
+          <div class="category-name">Sut</div>
+        </a>
+        <a href="results.html?category=Non mahsulotlari" class="category-card" data-category="Non mahsulotlari">
+          <div class="category-icon">🍞</div>
+          <div class="category-name">Non</div>
+        </a>
+        <a href="results.html?category=Meva-sabzavot" class="category-card" data-category="Meva-sabzavot">
+          <div class="category-icon">🍎</div>
+          <div class="category-name">Meva</div>
+        </a>
+        <a href="results.html?category=Maishiy tovarlar" class="category-card" data-category="Maishiy tovarlar">
+          <div class="category-icon">🧹</div>
+          <div class="category-name">Maishiy</div>
+        </a>
+        <a href="results.html?category=Bolalar uchun" class="category-card" data-category="Bolalar uchun">
+          <div class="category-icon">👶</div>
+          <div class="category-name">Bolalar</div>
+        </a>
+        <a href="results.html?category=Tayyor ovqat" class="category-card" data-category="Tayyor ovqat">
+          <div class="category-icon">🍱</div>
+          <div class="category-name">Tayyor</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trending Searches -->
+  <section style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.05) 0%, rgba(6, 182, 212, 0.05) 100%);">
+    <div class="container">
+      <div class="section-header">
+        <h2>Bugun eng ko'p qidirilganlar</h2>
+        <p>Ommabop mahsulotlarni o'zing izla yoki qidirish tarixini ko'rish</p>
+      </div>
+      <div class="trending-keywords" style="justify-content: center; gap: 12px;">
+        <span class="keyword-pill">mol go'shti</span>
+        <span class="keyword-pill">tuxum</span>
+        <span class="keyword-pill">cola 1l</span>
+        <span class="keyword-pill">lavash</span>
+        <span class="keyword-pill">sut 1l</span>
+        <span class="keyword-pill">kir yuvish</span>
+        <span class="keyword-pill">banan</span>
+        <span class="keyword-pill">shakar</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it Works -->
+  <section style="background-color: white;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Qanday ishlaydi?</h2>
+        <p>Mands Market orqali mahsulot izlash jarayoni juda oson</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h4>Mahsulotni yozing</h4>
+          <p>Siz qidirayotgan mahsulot nomini qidiruv satrida yozing</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h4>Tumanni tanlang</h4>
+          <p>O'ngiz yashayotgan yoki shasshda xohlagan tumanni tanlang</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h4>Narxlarni solishtiring</h4>
+          <p>Ushbu mahsulotning turli do'konlardagi narxlarini ko'ring</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">4</div>
+          <h4>Eng arzon variantni toping</h4>
+          <p>Eng arzonini tanlang va bevosita do'konga o'ting</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Supported Stores -->
+  <section style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.05) 0%, rgba(6, 182, 212, 0.05) 100%);">
+    <div class="container">
+      <div class="section-header">
+        <h2>Qo'llab-quvvatlanadigan do'konlar</h2>
+        <p>Mands Market bu do'konlarning narxlarini taqqoslaydi</p>
+      </div>
+      <div class="stores-grid">
+        <div class="store-card">Korzinka Go</div>
+        <div class="store-card">Yandex Lavka</div>
+        <div class="store-card">Havas</div>
+        <div class="store-card">Makro</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section style="background-color: white;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Ommabop solishtirmalar</h2>
+        <p>Ko'p odam qidirayotgan mahsulotlarning narxlarini solishtiring</p>
+      </div>
+      <div class="products-grid">
+        <a href="product.html?id=1" style="text-decoration: none; color: inherit;">
+          <div class="product-card">
+            <div class="product-image">🥩</div>
+            <div class="product-content">
+              <div class="product-name">Mol go'shti 1 kg</div>
+              <div class="product-meta">Go'sht</div>
+              <div class="product-price">82 000 so'm</div>
+              <div class="product-stores">4 do'konda topildi</div>
+              <button class="product-button">Solishtirish</button>
+            </div>
+          </div>
+        </a>
+        <a href="product.html?id=2" style="text-decoration: none; color: inherit;">
+          <div class="product-card">
+            <div class="product-image">🥚</div>
+            <div class="product-content">
+              <div class="product-name">Tuxum 10 dona</div>
+              <div class="product-meta">Tuxum</div>
+              <div class="product-price">27 000 so'm</div>
+              <div class="product-stores">4 do'konda topildi</div>
+              <button class="product-button">Solishtirish</button>
+            </div>
+          </div>
+        </a>
+        <a href="product.html?id=3" style="text-decoration: none; color: inherit;">
+          <div class="product-card">
+            <div class="product-image">🥤</div>
+            <div class="product-content">
+              <div class="product-name">Coca-Cola 1L</div>
+              <div class="product-meta">Ichimliklar</div>
+              <div class="product-price">14 500 so'm</div>
+              <div class="product-stores">4 do'konda topildi</div>
+              <button class="product-button">Solishtirish</button>
+            </div>
+          </div>
+        </a>
+        <a href="product.html?id=4" style="text-decoration: none; color: inherit;">
+          <div class="product-card">
+            <div class="product-image">🥛</div>
+            <div class="product-content">
+              <div class="product-name">Sut 1L</div>
+              <div class="product-meta">Sut mahsulotlari</div>
+              <div class="product-price">31 500 so'm</div>
+              <div class="product-stores">4 do'konda topildi</div>
+              <button class="product-button">Solishtirish</button>
+            </div>
+          </div>
+        </a>
+        <a href="product.html?id=5" style="text-decoration: none; color: inherit;">
+          <div class="product-card">
+            <div class="product-image">🥙</div>
+            <div class="product-content">
+              <div class="product-name">Lavash</div>
+              <div class="product-meta">Non mahsulotlari</div>
+              <div class="product-price">8 200 so'm</div>
+              <div class="product-stores">4 do'konda topildi</div>
+              <button class="product-button">Solishtirish</button>
+            </div>
+          </div>
+        </a>
+        <a href="product.html?id=6" style="text-decoration: none; color: inherit;">
+          <div class="product-card">
+            <div class="product-image">🍌</div>
+            <div class="product-content">
+              <div class="product-name">Banan 1 kg</div>
+              <div class="product-meta">Meva-sabzavot</div>
+              <div class="product-price">21 000 so'm</div>
+              <div class="product-stores">4 do'konda topildi</div>
+              <button class="product-button">Solishtirish</button>
+            </div>
+          </div>
+        </a>
+        <a href="product.html?id=7" style="text-decoration: none; color: inherit;">
+          <div class="product-card">
+            <div class="product-image">🍎</div>
+            <div class="product-content">
+              <div class="product-name">Olma 1 kg</div>
+              <div class="product-meta">Meva-sabzavot</div>
+              <div class="product-price">17 500 so'm</div>
+              <div class="product-stores">4 do'konda topildi</div>
+              <button class="product-button">Solishtirish</button>
+            </div>
+          </div>
+        </a>
+        <a href="product.html?id=11" style="text-decoration: none; color: inherit;">
+          <div class="product-card">
+            <div class="product-image">🥤</div>
+            <div class="product-content">
+              <div class="product-name">Pepsi 1.5L</div>
+              <div class="product-meta">Ichimliklar</div>
+              <div class="product-price">18 000 so'm</div>
+              <div class="product-stores">4 do'konda topildi</div>
+              <button class="product-button">Solishtirish</button>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.05) 0%, rgba(6, 182, 212, 0.05) 100%);">
+    <div class="container">
+      <div class="section-header">
+        <h2>Nima uchun Mands Market?</h2>
+        <p>Mands Market sizga waqt va pulni tejashiga yordam beradi</p>
+      </div>
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div style="font-size: 2rem; margin-bottom: 12px;">⏱️</div>
+          Vaqtni tejaydi
+        </div>
+        <div class="benefit-card">
+          <div style="font-size: 2rem; margin-bottom: 12px;">💰</div>
+          Pulni tejaydi
+        </div>
+        <div class="benefit-card">
+          <div style="font-size: 2rem; margin-bottom: 12px;">📍</div>
+          Joyini qayd qiladi
+        </div>
+        <div class="benefit-card">
+          <div style="font-size: 2rem; margin-bottom: 12px;">🔍</div>
+          Har xil variantni ko'rsatadi
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section style="background-color: white;">
+    <div class="container">
+      <div class="cta-section">
+        <h2>Bugundan boshlab arzon xarij qiling</h2>
+        <p>Mands Market orqali Toshkentda eng arzon narxlarni toping</p>
+        <button class="cta-button" onclick="document.querySelector('.search-input').focus();">Qidirishni boshlang</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+        <h4>Mands Market</h4>
+        <p>Toshkentda mahsulotlar uchun eng arzon narxlarni toping.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Kategoriyalar</h4>
+        <ul>
+          <li><a href="results.html?category=Go'sht">Go'sht</a></li>
+          <li><a href="results.html?category=Ichimliklar">Ichimliklar</a></li>
+          <li><a href="results.html?category=Sut mahsulotlari">Sut mahsulotlari</a></li>
+          <li><a href="results.html?category=Non mahsulotlari">Non mahsulotlari</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Do'konlar</h4>
+        <ul>
+          <li>Korzinka Go</li>
+          <li>Yandex Lavka</li>
+          <li>Havas</li>
+          <li>Makro</li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Foydali havolalar</h4>
+        <ul>
+          <li><a href="#">Biz haqida</a></li>
+          <li><a href="#">Aloqa</a></li>
+          <li><a href="#">Shartlar</a></li>
+          <li><a href="#">Maxfiylik</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Mands Market. Barcha huquqlar saqlanib qolgan.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

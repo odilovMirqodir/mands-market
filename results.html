@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qidiruv Natijalari - Mands Market</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="results">
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo">
+        <span>Mands Market</span>
+        <div class="logo-tagline">Eng arzon narxni toping</div>
+      </a>
+      
+      <div class="header-center">
+        <div class="district-selector">📍 Yunusobod</div>
+      </div>
+
+      <div class="header-right">
+        <div class="auth-links">
+          <a href="login.html">Kirish</a>
+          <a href="register.html">Ro'yxatdan o'tish</a>
+        </div>
+        <button class="menu-toggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Results Section -->
+  <section style="padding: 0;">
+    <div class="results-page">
+      <!-- Filters Sidebar -->
+      <aside class="results-filters">
+        <div class="filter-group">
+          <div class="filter-title">Tuman</div>
+          <select class="district-select" style="width: 100%; padding: 8px; border: 1px solid var(--border-light); border-radius: var(--radius-md);">
+            <option value="Yunusobod">Yunusobod</option>
+            <option value="Chilonzor">Chilonzor</option>
+            <option value="Mirobod">Mirobod</option>
+            <option value="Mirzo-Ulug'bek">Mirzo-Ulug'bek</option>
+            <option value="Yakkasaroy">Yakkasaroy</option>
+            <option value="Sergeli">Sergeli</option>
+            <option value="Olmazor">Olmazor</option>
+            <option value="Shayxontohur">Shayxontohur</option>
+            <option value="Uchtepa">Uchtepa</option>
+            <option value="Yashnobod">Yashnobod</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-title">Do'konlar</div>
+          <div class="filter-options">
+            <div class="filter-option">
+              <input type="checkbox" id="korzinka" checked>
+              <label for="korzinka">Korzinka Go</label>
+            </div>
+            <div class="filter-option">
+              <input type="checkbox" id="yandex" checked>
+              <label for="yandex">Yandex Lavka</label>
+            </div>
+            <div class="filter-option">
+              <input type="checkbox" id="havas" checked>
+              <label for="havas">Havas</label>
+            </div>
+            <div class="filter-option">
+              <input type="checkbox" id="makro" checked>
+              <label for="makro">Makro</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-title">Narx oraligi</div>
+          <input type="range" min="0" max="100" value="100" style="width: 100%; margin-bottom: 8px;">
+          <div style="font-size: 0.85rem; color: var(--text-muted);">0 - ∞ so'm</div>
+        </div>
+
+        <div class="filter-group">
+          <div class="filter-options">
+            <div class="filter-option">
+              <input type="checkbox" id="available" checked>
+              <label for="available">Faqat mavjud</label>
+            </div>
+            <div class="filter-option">
+              <input type="checkbox" id="discounted">
+              <label for="discounted">Faqat chegirmali</label>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Results Content -->
+      <div class="results-content">
+        <div class="results-header">
+          <div>
+            <div class="results-title" id="results-title">Natijalar</div>
+            <div style="font-size: 0.875rem; color: var(--text-muted); margin-top: 4px;">Oxirgi yangilanish: bugun</div>
+          </div>
+          <select class="results-sort">
+            <option value="cheapest">Eng arzon</option>
+            <option value="expensive">Eng qimmat</option>
+            <option value="discount">Eng katta chegirma</option>
+            <option value="popular">Eng ommabop</option>
+          </select>
+        </div>
+
+        <div class="results-list">
+          <!-- Results will be rendered here by JavaScript -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="margin-top: 48px;">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h4>Mands Market</h4>
+        <p>Toshkentda mahsulotlar uchun eng arzon narxlarni toping.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Kategoriyalar</h4>
+        <ul>
+          <li><a href="results.html?category=Go'sht">Go'sht</a></li>
+          <li><a href="results.html?category=Ichimliklar">Ichimliklar</a></li>
+          <li><a href="results.html?category=Sut mahsulotlari">Sut mahsulotlari</a></li>
+          <li><a href="results.html?category=Non mahsulotlari">Non mahsulotlari</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Do'konlar</h4>
+        <ul>
+          <li>Korzinka Go</li>
+          <li>Yandex Lavka</li>
+          <li>Havas</li>
+          <li>Makro</li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Foydali havolalar</h4>
+        <ul>
+          <li><a href="#">Biz haqida</a></li>
+          <li><a href="#">Aloqa</a></li>
+          <li><a href="#">Shartlar</a></li>
+          <li><a href="#">Maxfiylik</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Mands Market. Barcha huquqlar saqlanib qolgan.</p>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

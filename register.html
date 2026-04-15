@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ro'yxatdan o'tish - Mands Market</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="register">
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo">
+        <span>Mands Market</span>
+        <div class="logo-tagline">Eng arzon narxni toping</div>
+      </a>
+      
+      <div class="header-center">
+        <div class="district-selector">📍 Yunusobod</div>
+      </div>
+
+      <div class="header-right">
+        <div class="auth-links">
+          <a href="login.html">Kirish</a>
+          <a href="register.html">Ro'yxatdan o'tish</a>
+        </div>
+        <button class="menu-toggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Auth Container -->
+  <div class="auth-container">
+    <!-- Left Panel -->
+    <div class="auth-panel">
+      <div style="text-align: center;">
+        <h2>Mands Market&apos;ga qo'shiling</h2>
+        <p style="margin-top: 16px;">Akkaunt yarating va eng arzon narxlarni topib boshlang</p>
+        <div style="font-size: 4rem; margin-top: 32px;">✨</div>
+      </div>
+    </div>
+
+    <!-- Right Form -->
+    <div class="auth-form">
+      <h2>Ro'yxatdan o'tish</h2>
+
+      <form onsubmit="return false;">
+        <div class="form-group">
+          <label for="fullname">To'liq ism</label>
+          <input 
+            type="text" 
+            id="fullname" 
+            placeholder="Sizning ismingiz" 
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="register-email">Email manzili</label>
+          <input 
+            type="email" 
+            id="register-email" 
+            placeholder="sizning@email.com" 
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="register-password">Parol</label>
+          <input 
+            type="password" 
+            id="register-password" 
+            placeholder="Kuchli parol tanlang" 
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="confirm-password">Parolni tasdiqlang</label>
+          <input 
+            type="password" 
+            id="confirm-password" 
+            placeholder="Parolni qayta kiriting" 
+            required
+          >
+        </div>
+
+        <div class="form-checkbox">
+          <input type="checkbox" id="terms" required>
+          <label for="terms">
+            Men 
+            <a href="#" style="color: var(--primary); text-decoration: none;">shartlar va shartlarni</a> 
+            qabul qilaman
+          </label>
+        </div>
+
+        <button type="submit" class="auth-submit">Ro'yxatdan o'tish</button>
+      </form>
+
+      <div class="auth-register">
+        Allaqachon akkauntingiz bor? 
+        <a href="login.html">Kiring</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

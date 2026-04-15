@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kirish - Mands Market</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="login">
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo">
+        <span>Mands Market</span>
+        <div class="logo-tagline">Eng arzon narxni toping</div>
+      </a>
+      
+      <div class="header-center">
+        <div class="district-selector">📍 Yunusobod</div>
+      </div>
+
+      <div class="header-right">
+        <div class="auth-links">
+          <a href="login.html">Kirish</a>
+          <a href="register.html">Ro'yxatdan o'tish</a>
+        </div>
+        <button class="menu-toggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Auth Container -->
+  <div class="auth-container">
+    <!-- Left Panel -->
+    <div class="auth-panel">
+      <div style="text-align: center;">
+        <h2>Mands Market&apos;ga xush kelibsiz</h2>
+        <p style="margin-top: 16px;">Toshkentda eng arzon narxlarni topib, pulni tejang</p>
+        <div style="font-size: 4rem; margin-top: 32px;">🛒</div>
+      </div>
+    </div>
+
+    <!-- Right Form -->
+    <div class="auth-form">
+      <h2>Kirish</h2>
+
+      <form onsubmit="return false;">
+        <div class="form-group">
+          <label for="email">Email manzili</label>
+          <input 
+            type="email" 
+            id="email" 
+            placeholder="sizning@email.com" 
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="password">Parol</label>
+          <input 
+            type="password" 
+            id="password" 
+            placeholder="Parolingizni kiriting" 
+            required
+          >
+        </div>
+
+        <div class="form-checkbox">
+          <input type="checkbox" id="remember">
+          <label for="remember">Meni eslab qo'l</label>
+        </div>
+
+        <div class="form-links">
+          <a href="#forgot">Parolni unutdingizmi?</a>
+          <a href="#help">Yordam kerakmi?</a>
+        </div>
+
+        <button type="submit" class="auth-submit">Kirish</button>
+      </form>
+
+      <div class="auth-register">
+        Akkauntingiz yo'qmi? 
+        <a href="register.html">Ro'yxatdan o'ting</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
